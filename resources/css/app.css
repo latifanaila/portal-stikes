@@ -6,6 +6,163 @@
 @source '../**/*.js';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    /* Warna sesuai design/DESIGN.md */
+    --color-primary: #0F766E;
+    --color-on-primary: #FFFFFF;
+    --color-primary-container: #CCFBF1;
+    --color-on-primary-container: #115E59;
+    --color-secondary: #334155;
+    --color-on-secondary: #FFFFFF;
+    --color-secondary-container: #E2E8F0;
+    --color-on-secondary-container: #1E293B;
+    --color-tertiary: #C2410C;
+    --color-on-tertiary: #FFFFFF;
+    --color-tertiary-container: #FFEDD5;
+    --color-on-tertiary-container: #9A3412;
+    --color-accent-soft: #FB923C;
+    --color-background: #F8FAFC;
+    --color-on-background: #0F172A;
+    --color-surface: #FFFFFF;
+    --color-on-surface: #0F172A;
+    --color-surface-container-lowest: #FFFFFF;
+    --color-surface-container-low: #F1F5F9;
+    --color-surface-container: #E2E8F0;
+    --color-surface-container-high: #CBD5E1;
+    --color-on-surface-variant: #475569;
+    --color-outline: #64748B;
+    --color-outline-variant: #E2E8F0;
+    --color-success: #15803D;
+    --color-on-success: #FFFFFF;
+    --color-success-container: #DCFCE7;
+    --color-on-success-container: #166534;
+    --color-warning: #B45309;
+    --color-on-warning: #FFFFFF;
+    --color-warning-container: #FEF3C7;
+    --color-on-warning-container: #92400E;
+    --color-error: #B91C1C;
+    --color-on-error: #FFFFFF;
+    --color-error-container: #FEE2E2;
+    --color-on-error-container: #991B1B;
+
+    /* Tipografi */
+    --font-headline: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-title: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-label: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Red Hat Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --text-display-lg: 48px;
+    --text-display-lg--line-height: 56px;
+    --text-display-lg--letter-spacing: -0.75px;
+    --text-display-lg--font-weight: 700;
+
+    --text-display-lg-mobile: 30px;
+    --text-display-lg-mobile--line-height: 38px;
+    --text-display-lg-mobile--letter-spacing: -0.4px;
+    --text-display-lg-mobile--font-weight: 700;
+
+    --text-headline-lg: 36px;
+    --text-headline-lg--line-height: 44px;
+    --text-headline-lg--letter-spacing: -0.5px;
+    --text-headline-lg--font-weight: 700;
+
+    --text-headline-lg-mobile: 24px;
+    --text-headline-lg-mobile--line-height: 32px;
+    --text-headline-lg-mobile--letter-spacing: -0.25px;
+    --text-headline-lg-mobile--font-weight: 700;
+
+    --text-headline-md: 26px;
+    --text-headline-md--line-height: 34px;
+    --text-headline-md--letter-spacing: -0.25px;
+    --text-headline-md--font-weight: 600;
+
+    --text-headline-sm: 20px;
+    --text-headline-sm--line-height: 28px;
+    --text-headline-sm--letter-spacing: -0.1px;
+    --text-headline-sm--font-weight: 600;
+
+    --text-title-lg: 18px;
+    --text-title-lg--line-height: 26px;
+    --text-title-lg--letter-spacing: 0px;
+    --text-title-lg--font-weight: 600;
+
+    --text-title-md: 16px;
+    --text-title-md--line-height: 24px;
+    --text-title-md--letter-spacing: 0px;
+    --text-title-md--font-weight: 600;
+
+    --text-body-lg: 16px;
+    --text-body-lg--line-height: 26px;
+    --text-body-lg--letter-spacing: 0px;
+    --text-body-lg--font-weight: 400;
+
+    --text-body-md: 14px;
+    --text-body-md--line-height: 22px;
+    --text-body-md--letter-spacing: 0px;
+    --text-body-md--font-weight: 400;
+
+    --text-body-sm: 12px;
+    --text-body-sm--line-height: 18px;
+    --text-body-sm--letter-spacing: 0px;
+    --text-body-sm--font-weight: 500;
+
+    --text-label-lg: 14px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.1px;
+    --text-label-lg--font-weight: 600;
+
+    --text-label-md: 12px;
+    --text-label-md--line-height: 16px;
+    --text-label-md--letter-spacing: 0.2px;
+    --text-label-md--font-weight: 600;
+
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 16px;
+    --text-label-sm--letter-spacing: 0.3px;
+    --text-label-sm--font-weight: 500;
+
+    /* Radius */
+    --radius-sm: 6px;
+    --radius-DEFAULT: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+
+    /* Jarak */
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section: 64px;
+    --spacing-page-margin: 24px;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-background text-on-surface font-body antialiased;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+    }
 }
