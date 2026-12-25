@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Lahan Praktik — Admin STIKes Banua Sehat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e12f0bffd56c48a4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#CCFBF1',
+        'on-primary-container': '#115E59',
+        'secondary': '#334155',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E2E8F0',
+        'on-secondary-container': '#1E293B',
+        'tertiary': '#C2410C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDD5',
+        'on-tertiary-container': '#9A3412',
+        'accent-soft': '#FB923C',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'surface-container-high': '#CBD5E1',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#166534',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+    <aside class="w-64 shrink-0 min-h-screen bg-surface border-r border-outline-variant flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">local_hospital</span>
+          </div>
+          <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">STIKes Banua Sehat</span>
+        </div>
+        <nav aria-label="Menu Admin" class="flex flex-col gap-gutter-xs">
+          <a href="#dashboard" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="#kelola-lahan" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
+            <span data-design-text-token="label-lg">Kelola Lahan Praktik</span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="bg-surface border-b border-outline-variant h-20 px-8 flex items-center justify-between">
+        <div class="flex items-center gap-gutter-md">
+          <a href="#kelola-lahan" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-low text-on-surface hover:bg-surface-container" aria-label="Kembali">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          </a>
+          <div>
+            <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Tambah / Ubah Lahan Praktik</h1>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Lengkapi informasi fasilitas kesehatan mitra dan kuota mahasiswa.</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-8">
+        <form action="#kelola-lahan" class="max-w-4xl bg-surface rounded-xl border border-outline-variant p-8 shadow-sm flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-2 gap-gutter-lg">
+            <label class="flex flex-col gap-gutter-xs col-span-2">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Nama Lahan Praktik</span>
+              <input type="text" value="RSUD Ulin Banjarmasin" placeholder="Masukkan nama instansi" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Jenis Fasilitas</span>
+              <select class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+                <option value="rs" selected>Rumah Sakit</option>
+                <option value="puskesmas">Puskesmas</option>
+                <option value="klinik">Klinik</option>
+                <option value="apotek">Apotek</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Kota / Kabupaten</span>
+              <input type="text" value="Kota Banjarmasin" placeholder="Contoh: Kota Banjarbaru" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Pembimbing Klinik (CI)</span>
+              <input type="text" value="Ns. Ahmad Fauzi, S.Kep., M.Kep." placeholder="Nama pembimbing klinik" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Kapasitas Mahasiswa</span>
+              <input type="number" value="40" placeholder="Jumlah kuota" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/20">
+            </label>
+
+            <div class="col-span-2 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Program Studi Terkait</span>
+              <div class="flex flex-wrap gap-gutter-lg pt-1">
+                <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                  <input type="checkbox" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">S1 Keperawatan</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                  <input type="checkbox" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">D3 Kebidanan</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                  <input type="checkbox" checked class="rounded border-outline-variant text-primary focus:ring-primary">
+                  <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">D3 Farmasi</span>
+                </label>
+              </div>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs col-span-2">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Alamat Lengkap</span>
+              <textarea rows="2" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">Jl. A. Yani Km 2,5 No. 43, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin</textarea>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs col-span-2">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Deskripsi Lahan Praktik</span>
+              <textarea rows="4" class="w-full rounded border border-outline-variant bg-surface px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">Rumah sakit rujukan utama tipe A di Kalimantan Selatan untuk praktik stase IGD, ICU, bedah-medikal, kebidanan, dan farmasi klinis.</textarea>
+            </label>
+          </div>
+
+          <div class="pt-4 border-t border-outline-variant flex items-center justify-end gap-gutter-md">
+            <a href="#kelola-lahan" class="px-5 py-2.5 rounded bg-surface text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-low">Batal</a>
+            <button type="submit" class="px-6 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-90">Simpan Lahan Praktik</button>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>
