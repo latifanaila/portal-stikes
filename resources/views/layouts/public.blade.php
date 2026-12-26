@@ -13,11 +13,6 @@
         ['label' => 'Fasilitas', 'url' => route('home').'#fasilitas', 'active' => false],
     ];
 
-    $footerPrograms = [
-        ['name' => 'S1 Keperawatan', 'slug' => 's1-keperawatan'],
-        ['name' => 'D3 Kebidanan', 'slug' => 'd3-kebidanan'],
-        ['name' => 'D3 Farmasi', 'slug' => 'd3-farmasi'],
-    ];
 @endphp
 
 <!DOCTYPE html>
@@ -63,10 +58,11 @@
                 </nav>
 
                 <div class="flex items-center gap-2 shrink-0">
-                    <span class="hidden sm:inline-flex items-center gap-1 px-4 py-2 rounded-[8px] bg-surface text-primary border border-primary font-label text-label-lg whitespace-nowrap select-none" title="Portal admin akan tersedia pada tahap berikutnya">
+                    <a href="{{ auth()->check() ? route('admin.dashboard') : route('login') }}"
+                       class="hidden sm:inline-flex items-center gap-1 px-4 py-2 rounded-[8px] bg-surface text-primary border border-primary font-label text-label-lg whitespace-nowrap">
                         <x-icon name="user" class="w-4 h-4" />
                         <span>Portal Admin</span>
-                    </span>
+                    </a>
                     <button type="button"
                             @click="open = !open"
                             :aria-expanded="open.toString()"
@@ -88,9 +84,10 @@
                         {{ $item['label'] }}
                     </a>
                 @endforeach
-                <span class="mt-1 px-4 py-2.5 rounded-[8px] bg-primary text-on-primary text-center font-label text-label-lg select-none">
+                <a href="{{ auth()->check() ? route('admin.dashboard') : route('login') }}" @click="open = false"
+                   class="mt-1 px-4 py-2.5 rounded-[8px] bg-primary text-on-primary text-center font-label text-label-lg">
                     Portal Admin
-                </span>
+                </a>
             </nav>
         </header>
 
@@ -106,12 +103,12 @@
                         <span class="font-headline text-title-lg text-surface">STIKes Banua Sehat</span>
                     </div>
                     <p class="font-body text-body-md text-surface-container-high max-w-sm">
-                        Jl. A. Yani Km 32, Loktabat Selatan, Kota Banjarbaru, Kalimantan Selatan 70712
+                        {{ $layoutSettings['address'] ?? 'Jl. A. Yani Km 32, Loktabat Selatan, Kota Banjarbaru, Kalimantan Selatan 70712' }}
                     </p>
                     <p class="font-body text-body-sm text-surface-container flex flex-wrap items-center gap-x-2 gap-y-1">
-                        <span class="inline-flex items-center gap-1"><x-icon name="mail" class="w-4 h-4" /> info@stikesbanuasehat.ac.id</span>
+                        <span class="inline-flex items-center gap-1"><x-icon name="mail" class="w-4 h-4" /> {{ $layoutSettings['email'] ?? 'info@stikesbanuasehat.ac.id' }}</span>
                         <span aria-hidden="true">•</span>
-                        <span class="inline-flex items-center gap-1"><x-icon name="phone" class="w-4 h-4" /> (0511) 477-2890</span>
+                        <span class="inline-flex items-center gap-1"><x-icon name="phone" class="w-4 h-4" /> {{ $layoutSettings['phone'] ?? '(0511) 477-2890' }}</span>
                     </p>
                 </div>
 
@@ -125,9 +122,9 @@
 
                 <div class="md:col-span-4 flex flex-col gap-2">
                     <h2 class="font-headline text-title-md text-surface">Program Studi</h2>
-                    @foreach ($footerPrograms as $program)
-                        <a href="{{ route('study-programs.show', $program['slug']) }}" class="font-body text-body-md text-surface-container hover:text-surface transition-colors duration-150">
-                            {{ $program['name'] }}
+                    @foreach ($layoutPrograms as $program)
+                        <a href="{{ route('study-programs.show', $program->slug) }}" class="font-body text-body-md text-surface-container hover:text-surface transition-colors duration-150">
+                            {{ $program->name }}
                         </a>
                     @endforeach
                 </div>

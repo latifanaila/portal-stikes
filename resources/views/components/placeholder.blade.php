@@ -1,4 +1,4 @@
-@props(['variant' => 'campus', 'alt' => 'Ilustrasi placeholder', 'class' => 'w-full h-full'])
+@props(['variant' => 'campus', 'alt' => 'Ilustrasi placeholder', 'class' => 'w-full h-full', 'path' => null])
 
 @php
     $id = 'ph-'.str_replace('.', '', uniqid('', true));
@@ -8,6 +8,12 @@
     };
 @endphp
 
+@if ($path)
+    <img src="{{ \Illuminate\Support\Facades\Storage::disk(config('media.media_disk', 'public'))->url($path) }}"
+         alt="{{ $alt }}"
+         {{ $attributes->merge(['class' => 'block object-cover '.$class]) }}
+         loading="lazy">
+@else
 <svg {{ $attributes->merge(['class' => 'block '.$class]) }} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="{{ $alt }}">
     <defs>
         @switch($normalized)
@@ -156,3 +162,4 @@
             @break
     @endswitch
 </svg>
+@endif

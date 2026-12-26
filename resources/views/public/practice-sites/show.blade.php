@@ -9,7 +9,7 @@
 
         <div class="bg-surface rounded-lg lg:rounded-xl border border-outline-variant overflow-hidden shadow-sm grid grid-cols-1 lg:grid-cols-12">
             <div class="lg:col-span-6 bg-surface-container-low">
-                <x-placeholder :variant="$site['image']" :alt="$site['image_alt']" class="w-full h-56 sm:h-72 lg:h-full lg:min-h-[28rem]" />
+                <x-placeholder :variant="$site['image']" :path="$site['image_path'] ?? null" :alt="$site['image_alt']" class="w-full h-56 sm:h-72 lg:h-full lg:min-h-[28rem]" />
             </div>
 
             <div class="lg:col-span-6 p-5 md:p-8 flex flex-col justify-between gap-6">

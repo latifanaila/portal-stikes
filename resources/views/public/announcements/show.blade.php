@@ -23,7 +23,7 @@
             </header>
 
             <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
-                <x-placeholder :variant="$announcement['image']" :alt="$announcement['image_alt']" class="w-full h-48 sm:h-64" />
+                <x-placeholder :variant="$announcement['image']" :path="$announcement['image_path'] ?? null" :alt="$announcement['image_alt']" class="w-full h-48 sm:h-64" />
             </div>
 
             <div class="flex flex-col gap-4 max-w-prose">

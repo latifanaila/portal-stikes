@@ -20,7 +20,7 @@
             </header>
 
             <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
-                <x-placeholder :variant="$post['image']" :alt="$post['image_alt']" class="w-full h-56 sm:h-72 lg:h-96" />
+                <x-placeholder :variant="$post['image']" :path="$post['image_path'] ?? null" :alt="$post['image_alt']" class="w-full h-56 sm:h-72 lg:h-96" />
             </div>
 
             <div class="flex flex-col gap-4 max-w-prose">

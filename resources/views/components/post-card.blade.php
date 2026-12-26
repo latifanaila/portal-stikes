@@ -3,7 +3,7 @@
 <article class="group h-full flex flex-col justify-between bg-surface rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-150">
     <div>
         <a href="{{ route('posts.show', $post['slug']) }}" class="block overflow-hidden bg-surface-container-low" tabindex="-1" aria-hidden="true">
-            <x-placeholder :variant="$post['image']" :alt="$post['image_alt']" class="w-full h-44 sm:h-48 transition-transform duration-200 group-hover:scale-[1.02]" />
+            <x-placeholder :variant="$post['image']" :path="$post['image_path'] ?? null" :alt="$post['image_alt']" class="w-full h-44 sm:h-48 transition-transform duration-200 group-hover:scale-[1.02]" />
         </a>
         <div class="p-4 sm:p-6 flex flex-col gap-2">
             <x-badge :tone="$post['category_tone']" class="self-start">{{ $post['category'] }}</x-badge>

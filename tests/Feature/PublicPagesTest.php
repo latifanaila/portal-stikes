@@ -2,10 +2,25 @@
 
 namespace Tests\Feature;
 
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 class PublicPagesTest extends TestCase
 {
+    use RefreshDatabase;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        config([
+            'seeding.admin_password' => 'rahasia-admin-test',
+            'seeding.editor_password' => 'rahasia-editor-test',
+        ]);
+
+        $this->seed();
+    }
+
     public function test_beranda_menampilkan_seluruh_bagian_utama(): void
     {
         $response = $this->get('/');
