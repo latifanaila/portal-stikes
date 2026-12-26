@@ -4,7 +4,7 @@
     $capacityTone = $site['capacity'] >= 12 ? 'success' : 'warning';
 @endphp
 
-<article class="h-full flex flex-col justify-between bg-surface rounded-lg border border-outline-variant p-6 shadow-sm hover:shadow-md transition-shadow duration-150">
+<article class="flex flex-col justify-between bg-surface rounded-lg border border-outline-variant p-6 shadow-sm hover:shadow-md transition-shadow duration-150">
     <div class="flex flex-col gap-2">
         <div class="flex flex-wrap items-center justify-between gap-2">
             <x-badge :tone="$site['type_tone']">{{ $site['type'] }}</x-badge>

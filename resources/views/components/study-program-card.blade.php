@@ -8,7 +8,7 @@
     $cardBg = $background === 'background' ? 'bg-background' : 'bg-surface';
 @endphp
 
-<article class="h-full flex flex-col justify-between {{ $cardBg }} rounded-lg border border-outline-variant p-6 shadow-sm hover:shadow-md transition-shadow duration-150">
+<article class="flex flex-col justify-between {{ $cardBg }} rounded-lg border border-outline-variant p-6 shadow-sm hover:shadow-md transition-shadow duration-150">
     <div class="flex flex-col gap-4">
         <div class="w-12 h-12 rounded-md {{ $iconBox }} flex items-center justify-center shrink-0">
             <x-icon :name="$program['icon']" class="w-6 h-6" />

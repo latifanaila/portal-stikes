@@ -1,6 +1,6 @@
 @props(['post', 'cta' => 'Baca Selengkapnya'])
 
-<article class="group h-full flex flex-col justify-between bg-surface rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-150">
+<article class="group flex flex-col justify-between bg-surface rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-150">
     <div>
         <a href="{{ route('posts.show', $post['slug']) }}" class="block overflow-hidden bg-surface-container-low" tabindex="-1" aria-hidden="true">
             <x-placeholder :variant="$post['image']" :path="$post['image_path'] ?? null" :alt="$post['image_alt']" class="w-full h-44 sm:h-48 transition-transform duration-200 group-hover:scale-[1.02]" />

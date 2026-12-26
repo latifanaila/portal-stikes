@@ -194,7 +194,7 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-gutter-lg items-stretch">
                 @foreach ($facilities as $facility)
-                    <article class="h-full bg-surface rounded-lg border border-outline-variant p-4 sm:p-6 flex flex-col gap-2 shadow-sm">
+                    <article class="bg-surface rounded-lg border border-outline-variant p-4 sm:p-6 flex flex-col gap-2 shadow-sm">
                         @if (! empty($facility['image_path']))
                             <x-placeholder :variant="$facility['image'] ?? 'campus'" :path="$facility['image_path']" :alt="'Ilustrasi '.$facility['name']" class="w-full h-32 rounded-md mb-1" />
                         @else
