@@ -48,7 +48,7 @@ Sekolah tinggi kesehatan memerlukan portal untuk menyampaikan profil, berita, da
 | settings | key, value |
 | practice_sites | study_program_id, name, slug, type, address, city, supervisor, capacity, description, image, is_active |
 
-Relasi: satu program studi memiliki banyak lahan praktik.
+Relasi: lahan praktik dan program studi bersifat banyak ke banyak.
 
 ## 7. Aturan
 1. Validasi dilakukan di server.
