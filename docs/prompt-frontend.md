@@ -26,7 +26,23 @@ Ketentuan:
 Buat rencana singkat dulu, lalu kerjakan. Setelah selesai, jalankan npm run build dan sebutkan file yang dibuat.
 ```
 
-## Catatan perbaikan (isi sendiri)
-- Masalah yang ditemukan:
-- Prompt perbaikan:
-- Hasil:
+## Catatan perbaikan
+
+- Masalah: Error "Unable to locate a class or view for component [layouts.public]": layout dipanggil sebagai komponen padahal berkasnya di folder layouts
+  - Prompt perbaikan: Ubah layout dan view menjadi pola @extends/@section.
+  - Hasil: Semua view memakai @extends dan @section, test lulus.
+- Masalah: Test paginasi berita salah mengharapkan item halaman 1 muncul di halaman 2
+  - Prompt perbaikan: Sesuaikan assertion dengan isi halaman 2.
+  - Hasil: Assertion diganti ke judul item halaman 2 dan ringkasan "Menampilkan 7-8 dari 8 berita".
+- Masalah: Badge "Sambutan Ketua" versi desktop tetap tampil tersembunyi di mobile
+  - Prompt perbaikan: Bungkus x-badge dengan div ber-class hidden lg:block.
+  - Hasil: Badge hanya tampil di desktop, mobile memakai kartu avatar ringkas.
+- Masalah: Class tinggi gambar dari pemanggil x-placeholder tidak diterapkan
+  - Prompt perbaikan: Tambahkan prop class pada x-placeholder dan merge dengan class default.
+  - Hasil: Ilustrasi mengikuti tinggi yang diminta di tiap halaman.
+- Masalah: Ada loop @foreach tanpa efek di detail lahan praktik
+  - Prompt perbaikan: Hapus loop yang tidak terpakai.
+  - Hasil: Bagian aksi detail lebih rapi.
+- Masalah: di ponsel, beberapa kartu bertumpuk dengan bagian di bawahnya
+  - Perbaikan: class h-full pada kartu dihapus, lalu di-push ulang
+  - Hasil: tampilan mobile rapi.

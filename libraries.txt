@@ -1,0 +1,25 @@
+DAFTAR PUSTAKA (LIBRARIES) - Portal STIKes Banua Sehat
+Sumber: composer.json dan package.json
+
+PHP (Composer)
+- php ^8.3
+- laravel/framework ^13.0
+- laravel/tinker ^3.0
+- league/flysystem-aws-s3-v3 3.0
+
+PHP untuk pengembangan
+- fakerphp/faker ^1.23
+- laravel/pail ^1.2.5
+- laravel/pint ^1.27
+- mockery/mockery ^1.6
+- nunomaduro/collision ^8.6
+- phpunit/phpunit ^12.5.12
+
+JavaScript/CSS (NPM)
+- alpinejs ^3.17.6
+- @tailwindcss/vite ^4.0.0
+- axios ^1.11.0
+- concurrently ^9.0.1
+- laravel-vite-plugin ^2.0.0
+- tailwindcss ^4.0.0
+- vite ^7.0.7
