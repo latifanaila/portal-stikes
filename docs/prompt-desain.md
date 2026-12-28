@@ -33,5 +33,5 @@ Perbaiki tampilan mobile 360 px: navbar menjadi menu hamburger, kartu satu kolom
 ```
 
 ## Daftar revisi yang benar-benar dilakukan
-1. (isi sesuai hasil di Stitch)
-2. (isi sesuai hasil di Stitch)
+1. Beranda desktop dan mobile: ruang hero diperlega, dua tombol "Lihat Program Studi" dan "Lahan Praktik Klinik", tinggi kartu dan jarak antar bagian diseragamkan. Bukti: screenshots/revisi-desain-1.png
+2. Tampilan mobile 360 px: navbar menu hamburger, kartu satu kolom, filter program studi selebar layar, dan tabel admin dapat digeser. Bukti: screenshots/revisi-desain-2.png
